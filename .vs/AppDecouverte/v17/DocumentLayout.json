@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E061158C-AB38-43BC-B0D5-EFCDC8052B41}|AppDecouverte\\AppDecouverte.csproj|d:\\projet_programmation_c#_b2q2\\appdecouverte\\appdecouverte\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E061158C-AB38-43BC-B0D5-EFCDC8052B41}|AppDecouverte\\AppDecouverte.csproj|solutionrelative:appdecouverte\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E061158C-AB38-43BC-B0D5-EFCDC8052B41}|AppDecouverte\\AppDecouverte.csproj|D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\appdecouverte\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E061158C-AB38-43BC-B0D5-EFCDC8052B41}|AppDecouverte\\AppDecouverte.csproj|solutionrelative:appdecouverte\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E061158C-AB38-43BC-B0D5-EFCDC8052B41}|AppDecouverte\\AppDecouverte.csproj|D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\appdecouverte\\fichistogramme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E061158C-AB38-43BC-B0D5-EFCDC8052B41}|AppDecouverte\\AppDecouverte.csproj|solutionrelative:appdecouverte\\fichistogramme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E061158C-AB38-43BC-B0D5-EFCDC8052B41}|AppDecouverte\\AppDecouverte.csproj|D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\appdecouverte\\fichistogramme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E061158C-AB38-43BC-B0D5-EFCDC8052B41}|AppDecouverte\\AppDecouverte.csproj|solutionrelative:appdecouverte\\fichistogramme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FicHistogramme.cs",
+              "DocumentMoniker": "D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\AppDecouverte\\FicHistogramme.cs",
+              "RelativeDocumentMoniker": "AppDecouverte\\FicHistogramme.cs",
+              "ToolTip": "D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\AppDecouverte\\FicHistogramme.cs",
+              "RelativeToolTip": "AppDecouverte\\FicHistogramme.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwEIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:53:21.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FicHistogramme.cs [Design]",
+              "DocumentMoniker": "D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\AppDecouverte\\FicHistogramme.cs",
+              "RelativeDocumentMoniker": "AppDecouverte\\FicHistogramme.cs",
+              "ToolTip": "D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\AppDecouverte\\FicHistogramme.cs [Design]",
+              "RelativeToolTip": "AppDecouverte\\FicHistogramme.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:48:19.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\AppDecouverte\\Form1.cs",
+              "RelativeDocumentMoniker": "AppDecouverte\\Form1.cs",
+              "ToolTip": "D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\AppDecouverte\\Form1.cs",
+              "RelativeToolTip": "AppDecouverte\\Form1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T08:51:44.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\AppDecouverte\\Form1.cs",
+              "RelativeDocumentMoniker": "AppDecouverte\\Form1.cs",
+              "ToolTip": "D:\\projet_programmation_C#_B2Q2\\AppDecouverte\\AppDecouverte\\Form1.cs [Design]",
+              "RelativeToolTip": "AppDecouverte\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T08:46:29.751Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

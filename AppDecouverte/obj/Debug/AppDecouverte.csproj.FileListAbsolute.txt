@@ -1,0 +1,14 @@
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\bin\Debug\AppDecouverte.exe.config
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\bin\Debug\AppDecouverte.exe
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\bin\Debug\AppDecouverte.pdb
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecouverte.csproj.AssemblyReference.cache
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecouverte.Properties.Resources.resources
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecouverte.csproj.GenerateResource.cache
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecouverte.csproj.CoreCompileInputs.cache
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecouverte.exe
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecouverte.pdb
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\bin\Debug\Mes_Controle.pdb
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecouverte.exe.config
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecouverte.Form1.resources
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecou.707A69AE.Up2Date
+D:\projet_programmation_C#_B2Q2\AppDecouverte\AppDecouverte\obj\Debug\AppDecouverte.FicHistogramme.resources
